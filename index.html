@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>许馨怡 - 个人主页</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-white text-gray-900">
+    <header class="flex items-center justify-between p-6">
+        <div>
+            <h1 class="text-2xl font-extrabold">许馨怡</h1>
+            <p class="text-sm opacity-70">风景园林设计 专科生 · 园艺与生态设计爱好者</p>
+        </div>
+        <div class="flex gap-3">
+            <a href="#contact" class="px-4 py-2 bg-green-600 text-white rounded-md">联系我</a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+        <section class="mb-12">
+            <h2 class="text-4xl font-bold">嗨，我是许馨怡</h2>
+            <p class="mt-4 text-lg">我热爱自然与生态设计，擅长园林手绘、植物识别与微景观设计。</p>
+        </section>
+
+        <section id="projects" class="mb-12">
+            <h3 class="text-2xl font-semibold mb-6">校园与项目经历</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <article class="p-4 border rounded-lg">
+                    <h4 class="font-semibold">园林微景观创意设计社团 (社长)</h4>
+                    <p class="text-sm opacity-80 mt-2">主导社团种植项目，成功培育20+种观赏植物并长期维护50+盆植物。</p>
+                </article>
+                <article class="p-4 border rounded-lg">
+                    <h4 class="font-semibold">创新创业活动 (团队领导)</h4>
+                    <p class="text-sm opacity-80 mt-2">开发8款校园文创花卉产品，主导市场调研与养护运营，实现2.1%净利润率。</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="mb-12">
+            <h3 class="text-2xl font-semibold mb-4">联系我</h3>
+            <form class="space-y-3">
+                <input name="name" required class="w-full p-2 border rounded" placeholder="你的名字" />
+                <input name="email" type="email" required class="w-full p-2 border rounded" placeholder="你的邮箱" />
+                <textarea name="message" required class="w-full p-2 border rounded" rows="6" placeholder="写下你的消息..."></textarea>
+                <button type="submit" class="px-4 py-2 bg-green-500 text-white rounded-md">发送邮件</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="pt-8 border-t mt-8 text-center text-sm opacity-70">
+        © 2025 许馨怡 · 风景园林设计。热爱自然，追求生态美学。
+    </footer>
+</body>
+</html>
